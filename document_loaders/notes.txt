@@ -1,0 +1,47 @@
+# Deep Learning Notes
+
+## 1. Basics
+- Deep Learning = subset of Machine Learning using neural networks.
+- Key idea: learn hierarchical representations from data.
+- Requires large datasets + high compute (GPUs/TPUs).
+
+## 2. Neural Networks
+- Perceptron → basic unit (weights, bias, activation).
+- Feedforward Neural Network (FNN) → input → hidden → output.
+- Backpropagation → gradient descent optimization.
+
+## 3. Architectures
+- CNN (Convolutional Neural Network) → image processing, feature extraction.
+- RNN (Recurrent Neural Network) → sequential data (text, time series).
+- LSTM/GRU → improved RNNs for long dependencies.
+- Transformers → attention mechanism, state-of-the-art in NLP/vision.
+
+## 4. Training Concepts
+- Loss functions: Cross-Entropy, MSE.
+- Optimizers: SGD, Adam, RMSProp.
+- Regularization: Dropout, BatchNorm, Weight Decay.
+- Hyperparameters: learning rate, batch size, epochs.
+
+## 5. Applications
+- Computer Vision: classification, detection, segmentation.
+- NLP: text generation, translation, sentiment analysis.
+- Speech/Audio: recognition, synthesis.
+- Healthcare: disease detection, medical imaging.
+- Agriculture: crop disease detection (EfficientNet, MobileNet, YOLOv8).
+
+## 6. Tools & Frameworks
+- TensorFlow, Keras, PyTorch.
+- Hugging Face Transformers.
+- LangChain + Mistral AI (LLM integration).
+- ChromaDB / FAISS (vector databases for RAG).
+
+## 7. Deployment
+- Export models: ONNX, TFLite.
+- Serve via FastAPI, Flask, or Streamlit.
+- Edge AI: run models on mobile/IoT devices.
+
+## 8. Key Tips
+- Always preprocess data (normalize, augment).
+- Use transfer learning for small datasets.
+- Monitor metrics: accuracy, precision, recall, F1-score.
+- Document experiments for reproducibility.

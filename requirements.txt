@@ -1,0 +1,55 @@
+# Core LLM + LangChain
+langchain
+langchain-core
+langchain-community
+mistralai
+huggingface_hub
+openai
+tiktoken
+langchain-mistralai
+langchain-huggingface
+
+# Vector Databases (RAG backends)
+chromadb
+faiss-cpu
+pinecone-client
+weaviate-client
+
+# Embeddings
+sentence-transformers
+
+# Document Loaders (PDF, Word, Web, etc.)
+pypdf
+python-docx
+docx2txt
+unstructured
+beautifulsoup4
+html2text
+requests
+
+# Data Handling
+numpy
+pandas
+
+# Environment Management
+python-dotenv
+
+# Validation & Async
+pydantic
+aiohttp
+
+# API Layer (FastAPI + Uvicorn)
+fastapi
+uvicorn
+starlette
+
+# Testing & Processing
+pytest
+httpx
+black
+isort
+
+# Optional (advanced RAG tools)
+langchainhub
+langchain-experimental
+langchain-text-splitters
